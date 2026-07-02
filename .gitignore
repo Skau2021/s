@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.swp
+*.env
+.venv/
+venv/
+env/
+*.egg-info/
+trade_users.json
+=*
+/dist/
+/build/
+*.spec
